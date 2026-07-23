@@ -1,0 +1,42 @@
+# Image Classifier with Convolutional Neural Networks
+
+A machine learning project that trains and tests a Convolutional Neural Network (CNN) to classify images of cats and dogs using TensorFlow/Keras and OpenCV.
+
+## Overview
+
+This project provides both a Python script and a Jupyter Notebook implementation for binary image classification (Cats vs. Dogs). It handles data preprocessing, model construction via the Keras Sequential API, model training, and extensive testing/visualization of the predicted outputs using tools like Matplotlib and Tabulate.
+
+## Features
+
+- Custom data loading and preprocessing using OpenCV (`cv2`).
+- Construction of a Convolutional Neural Network (CNN) using the Keras Sequential API.
+- Binary classification using the Adam optimizer and binary cross-entropy loss.
+- Comprehensive prediction testing with tabulated output and color-coded console logging.
+- Advanced visualizations of results, including prediction samples, bar plots, pie charts, and histograms.
+
+## Technologies
+
+- **Primary Language**: Python, Jupyter Notebook
+- **Machine Learning**: TensorFlow, Keras
+- **Image Processing**: OpenCV (`cv2`)
+- **Numerical Computations**: NumPy
+- **Visualization**: Matplotlib
+- **Console Output**: Tabulate, Colorama
+
+## Architecture
+
+- `imageclassifier.py`: The standalone Python script containing data loading, model compilation, training, and prediction visualization routines.
+- `imageclassifier.ipynb`: An interactive Jupyter Notebook demonstrating the identical pipeline for exploratory execution and presentation.
+- `README.md`: Project documentation and dependency requirements.
+- Output files (`.png`): Various visualizations (e.g., `bar_plot.png`, `histogram.png`) generated during the model testing phase.
+
+## Usage
+
+1. Configure the `train_data_dir` and `test_dir` variables inside the script/notebook to point to the local dataset.
+2. Execute the notebook or script to train the CNN and evaluate its accuracy against the test dataset.
+
+## AI Guidance
+
+- This project does not utilize a `requirements.txt`; ensure that `tensorflow`, `opencv-python`, `numpy`, `matplotlib`, `tabulate`, and `colorama` are present in the environment before execution.
+- Maintain compatibility between the Jupyter Notebook (`.ipynb`) and the standalone Python script (`.py`) when suggesting changes to the model architecture.
+- Do not invent non-existent image datasets; rely on the user to provide the training directory structure.
